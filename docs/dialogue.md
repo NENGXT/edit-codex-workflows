@@ -1,8 +1,10 @@
-# 《桜乱》｜从空白时间线到 150 条候选字幕
+# 《桜乱》· 日语短剧字幕
 
 中文 · [日本語](dialogue.ja.md) · [English](dialogue.en.md) · [返回首页](../README.md)
 
-[播放 36 秒中文解说](https://github.com/NENGXT/edit-codex-workflows/raw/refs/heads/main/examples/films/dialogue.mp4) · [日本語版](https://github.com/NENGXT/edit-codex-workflows/raw/refs/heads/main/examples/films/dialogue-ja.mp4) · [English film](https://github.com/NENGXT/edit-codex-workflows/raw/refs/heads/main/examples/films/dialogue-en.mp4)
+我把第 3–10 集的 7 份原片整理为 **150 条带时间码的候选字幕**。初稿用来定位问题，难句要回到原镜头复听，再按角色语境改词、并句和核对入点。这套流程后来整理成了 Codex Skill。
+
+[播放中文制作演示](https://github.com/NENGXT/edit-codex-workflows/raw/refs/heads/main/examples/films/dialogue.mp4) · [打开日语短剧字幕校对 Skill](../skills/review-japanese-subtitles/SKILL.md)
 
 我想省下的是找句头、拖播放头、敲时间码的时间。识别结果一旦落到时间线上，我就可以谈具体镜头。遇到噪声、低语或模型写得通顺却跟表演对不上的词，还能随时调出那几秒的原声。
 

@@ -1,8 +1,10 @@
-# 『桜乱』｜白紙のタイムラインから字幕初稿150枚へ
+# 『桜乱』· 日本語字幕制作
 
 [中文](dialogue.md) · 日本語 · [English](dialogue.en.md) · [トップ](../README.ja.md)
 
-[36秒の日本語版を再生](https://github.com/NENGXT/edit-codex-workflows/raw/refs/heads/main/examples/films/dialogue-ja.mp4) · [中文](https://github.com/NENGXT/edit-codex-workflows/raw/refs/heads/main/examples/films/dialogue.mp4) · [English](https://github.com/NENGXT/edit-codex-workflows/raw/refs/heads/main/examples/films/dialogue-en.mp4)
+第3〜10話の素材7本から、**時間情報付きの字幕候補を150枚**用意しました。初稿を手がかりに聞きづらいカットへ戻り、芝居に合わせて言葉を決め、字幕をつなぎ直して画面上の入りを確認しました。この流れを Codex Skill にまとめています。
+
+[日本語の制作デモを見る](https://github.com/NENGXT/edit-codex-workflows/raw/refs/heads/main/examples/films/dialogue-ja.mp4) · [日本語字幕確認 Skill を開く（中文）](../skills/review-japanese-subtitles/SKILL.md)
 
 減らしたかったのは、巻き戻して一言ずつ頭を探し、終了位置を打ち込む作業だ。字幕の下地を先に作っておけば、音が潰れた言葉や芝居と食い違う字幕だけを、その場面で聞き直せる。
 

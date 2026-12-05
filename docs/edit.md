@@ -1,8 +1,10 @@
-# 游戏广告｜把改片意见对到画面，把声音对回剪点
+# Whiteout Survival · 日语游戏广告
 
 中文 · [日本語](edit.ja.md) · [English](edit.en.md) · [返回首页](../README.md)
 
-[播放 36 秒中文解说](https://github.com/NENGXT/edit-codex-workflows/raw/refs/heads/main/examples/films/edit.mp4) · [日本語](https://github.com/NENGXT/edit-codex-workflows/raw/refs/heads/main/examples/films/edit-ja.mp4) · [English](https://github.com/NENGXT/edit-codex-workflows/raw/refs/heads/main/examples/films/edit-en.mp4)
+我负责这条日语广告的剪辑与返修。游戏第一次出料之后，才接上演员的「できた！」。我把这种按画面定反应、同步调整对白和字幕、导出后复核的做法整理成了 Codex Skill。
+
+[播放中文制作演示](https://github.com/NENGXT/edit-codex-workflows/raw/refs/heads/main/examples/films/edit.mp4) · [打开达人游戏实况广告剪辑 Skill](../skills/edit-gameplay-ads/SKILL.md)
 
 **先看开场的同一秒。** 演员正要回应观众的一条评论。V3 跟着说话一行行换，读到第三行时第一行已经没了。我让 Codex 在 ChatCut 里改成 V4 的完整评论卡。观众可以先读问题，再看他怎么回答。下图直接截自两版竖屏导出。
 

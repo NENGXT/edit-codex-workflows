@@ -1,8 +1,10 @@
-# A subtitle track for *桜乱*: 150 draft cues across eight episodes
+# 桜乱 · Japanese drama subtitles
 
 [中文](dialogue.md) · [日本語](dialogue.ja.md) · English · [Home](../README.en.md)
 
-[Watch the 36-second English film](https://github.com/NENGXT/edit-codex-workflows/raw/refs/heads/main/examples/films/dialogue-en.mp4) · [Chinese](https://github.com/NENGXT/edit-codex-workflows/raw/refs/heads/main/examples/films/dialogue.mp4) · [Japanese](https://github.com/NENGXT/edit-codex-workflows/raw/refs/heads/main/examples/films/dialogue-ja.mp4)
+I prepared **150 timed draft cues** from seven source files for episodes 3–10. The first pass pointed me to the shots that needed review. I listened in context, decided the words, joined cues where needed, and checked their timing in picture. I later captured the workflow in a Codex skill.
+
+[Watch the English production demo](https://github.com/NENGXT/edit-codex-workflows/raw/refs/heads/main/examples/films/dialogue-en.mp4) · [Open the Japanese subtitle review skill in Chinese](../skills/review-japanese-subtitles/SKILL.md)
 
 The recurring cost was winding back to each line, finding both ends and typing it onto a blank timeline. I built a timed first pass so the editor could work in picture and go straight to the few seconds that needed attention.
 

@@ -1,8 +1,10 @@
-# Game advertising | Finding the frame for a reaction, and the offset in an export
+# Whiteout Survival · Japanese game ad
 
 [中文](edit.md) · [日本語](edit.ja.md) · English · [Home](../README.en.md)
 
-[Watch the 36-second English film](https://github.com/NENGXT/edit-codex-workflows/raw/refs/heads/main/examples/films/edit-en.mp4) · [Chinese](https://github.com/NENGXT/edit-codex-workflows/raw/refs/heads/main/examples/films/edit.mp4) · [Japanese](https://github.com/NENGXT/edit-codex-workflows/raw/refs/heads/main/examples/films/edit-ja.mp4)
+I edited and revised this Japanese ad. The actor’s “I did it!” comes after the first item emerges in the game. I turned that workflow into a Codex skill for matching reactions to the picture, moving the performance and captions together, and checking the exported film.
+
+[Watch the English production demo](https://github.com/NENGXT/edit-codex-workflows/raw/refs/heads/main/examples/films/edit-en.mp4) · [Open the game ad editing skill in Chinese](../skills/edit-gameplay-ads/SKILL.md)
 
 **Start with the same instant in the opening.** The actor is answering a viewer’s question. In V3, each line replaces the last. In V4, I used Codex to change the comment card in ChatCut: the viewer can read the entire question before hearing the reply. Both images come from the actual portrait exports.
 

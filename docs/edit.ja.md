@@ -1,8 +1,10 @@
-# ゲーム広告｜反応を置くフレームと、音が入る瞬間
+# Whiteout Survival · 日本向けゲーム広告
 
 [中文](edit.md) · 日本語 · [English](edit.en.md) · [トップ](../README.ja.md)
 
-[36秒の日本語版を再生](https://github.com/NENGXT/edit-codex-workflows/raw/refs/heads/main/examples/films/edit-ja.mp4) · [中文](https://github.com/NENGXT/edit-codex-workflows/raw/refs/heads/main/examples/films/edit.mp4) · [English](https://github.com/NENGXT/edit-codex-workflows/raw/refs/heads/main/examples/films/edit-en.mp4)
+日本向け広告の編集と修正を担当しました。ゲームで最初の一つが出てから、演者の「できた！」を置いています。画面に合わせて反応の位置を決め、小窓の芝居、音声、字幕を揃え、書き出し後に確認する手順を Codex Skill にまとめました。
+
+[日本語の制作デモを見る](https://github.com/NENGXT/edit-codex-workflows/raw/refs/heads/main/examples/films/edit-ja.mp4) · [ゲーム広告編集 Skill を開く（中文）](../skills/edit-gameplay-ads/SKILL.md)
 
 **まず冒頭の同じ瞬間を見る。** 演者が視聴者のコメントに答える場面。V3では一行ずつ入れ替わり、三行目に来ると最初の一行が消えていた。ChatCutのタイムラインをCodexから直し、V4では最初から全文を読める形にした。
 
