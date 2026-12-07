@@ -2,11 +2,20 @@
 
 中文 · [日本語](edit.ja.md) · [English](edit.en.md) · [返回首页](../README.md)
 
-我负责这条日语广告的剪辑与返修。游戏第一次出料之后，才接上演员的「できた！」。我把这种按画面定反应、同步调整对白和字幕、导出后复核的做法整理成了 Codex Skill。
+我负责这条日语达人实况广告的剪辑与返修。我选表演、定节奏、审片标注，Codex 在 ChatCut 中按时码修改并比对版本。
 
-[播放中文制作演示](https://github.com/NENGXT/edit-codex-workflows/raw/refs/heads/main/examples/films/edit.mp4) · [打开达人游戏实况广告剪辑 Skill](../skills/edit-gameplay-ads/SKILL.md)
+[播放中文制作演示](https://github.com/NENGXT/edit-codex-workflows/raw/refs/heads/main/examples/films/edit.mp4) · [打开达人游戏广告剪辑 Skill](../skills/edit-gameplay-ads/SKILL.md)
 
-**先看开场的同一秒。** 演员正要回应观众的一条评论。V3 跟着说话一行行换，读到第三行时第一行已经没了。我让 Codex 在 ChatCut 里改成 V4 的完整评论卡。观众可以先读问题，再看他怎么回答。下图直接截自两版竖屏导出。
+## 从竖版初剪到交付
+
+1. **竖版初剪。** 按 brief 核对必说台词、进出实况的剪点、玩法区间和尾卡。先按原速选表演，再搭出可以分别调整画面、对白和字幕的竖版素版。
+2. **审片返修。** 我把反馈标到当前版的时码。Codex 先逐句确认观众何时看得见动作，再把小窗、对白和字幕一起调。改完比对前后版本，原速复看受影响的句子和接缝。
+3. **多画幅交付。** 竖版是默认工作范围。本案收到扩版要求后，以确认过的剪辑节奏和混音为基准，按各画幅更换对应玩法、调整构图并核对成片规格。
+4. **更新剪辑 Skill。** 审片验收后，把能复用的做法补进去，记清适用情况、改法和复核步骤。
+
+## 两版开场评论
+
+演员正要回应观众的一条评论。V3 跟着说话一行行换，读到第三行时第一行已经没了。我让 Codex 在 ChatCut 里改成 V4 的完整评论卡。观众可以先读问题，再看他怎么回答。下图直接截自两版竖屏导出。
 
 ![V3和V4的真实评论卡按同一帧比较](../examples/edit/comment-revision.gif)
 

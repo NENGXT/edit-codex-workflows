@@ -2,11 +2,20 @@
 
 [中文](edit.md) · [日本語](edit.ja.md) · English · [Home](../README.en.md)
 
-I edited and revised this Japanese ad. The actor’s “I did it!” comes after the first item emerges in the game. I turned that workflow into a Codex skill for matching reactions to the picture, moving the performance and captions together, and checking the exported film.
+I edited and revised this Japanese ad featuring a creator playing *Whiteout Survival*. I chose the takes and pacing, then marked changes in review. I used Codex in ChatCut to make those timecoded revisions and compare the versions.
 
 [Watch the English production demo](https://github.com/NENGXT/edit-codex-workflows/raw/refs/heads/main/examples/films/edit-en.mp4) · [Open the game ad editing skill in Chinese](../skills/edit-gameplay-ads/SKILL.md)
 
-**Start with the same instant in the opening.** The actor is answering a viewer’s question. In V3, each line replaces the last. In V4, I used Codex to change the comment card in ChatCut: the viewer can read the entire question before hearing the reply. Both images come from the actual portrait exports.
+## From the portrait rough cut to delivery
+
+1. **Build the portrait rough cut.** Check the brief for required lines, the cuts into and out of gameplay, the gameplay excerpt, and the end card. Audition takes at their original speed and keep the picture, dialogue, and captions editable on separate tracks.
+2. **Revise against the review notes.** I mark feedback with timecodes from the current cut. Codex checks when each action becomes visible, then adjusts the inset performance, dialogue, and captions together. I compare the versions and review affected lines and cuts at normal speed.
+3. **Adapt to requested formats.** I work in portrait by default. For this ad, I adapted the confirmed pacing and mix to the requested landscape and 4:5 versions, using gameplay for each aspect ratio, reframing the shot, and checking the resulting exports.
+4. **Update the editing skill.** I record methods that passed review, with the problem they solve, the edit to make, and how to check it.
+
+## The opening comment in two versions
+
+The actor is answering a viewer’s question. In V3, each line replaces the last. In V4, I used Codex to change the comment card in ChatCut so the viewer can read the entire question before hearing the reply. Both images come from the actual portrait exports.
 
 ![The V3 comment changes line by line; the V4 comment is visible in full.](../examples/edit/comment-revision.gif)
 
@@ -15,6 +24,8 @@ I edited and revised this Japanese ad. The actor’s “I did it!” comes after
 ## Put the reaction on the action
 
 I kept gameplay, performance, dialogue, captions and the end card on separate tracks. At 36.37 s in the *Whiteout Survival* edit, the food finishes cooking: that gets “Whoa!” At 42.83 s the player still cannot push the item through. I held “I did it!” until the first item came out at 47.70 s. [Cut timings](../examples/edit/events.json)
+
+## Checks on the exported files
 
 | Revision | What I had checked | Recorded result |
 | --- | --- | --- |

@@ -6,9 +6,9 @@ These two productions show the editing decisions I made, the steps I delegated t
 
 ## Whiteout Survival · Japanese game ad
 
-I held the actor’s “I did it!” until the first item came out in the game. The viewer sees the result before hearing the reaction. During revisions I checked the picture-in-picture performance, dialogue, and captions together, then retested the audio cues and running time in the export.
+I edited and revised this Japanese game ad. I started with a portrait rough cut and timed each reaction to the gameplay. I then used Codex to adjust the inset, dialogue, and captions together at the timecodes I marked in review. Once we had settled the portrait edit, I adapted it to the requested landscape and 4:5 formats and checked each export.
 
-[Watch the demo and read the case](docs/edit.en.md) · [Game ad editing skill in Chinese](skills/edit-gameplay-ads/SKILL.md)
+[See the editing workflow and export checks](docs/edit.en.md) · [Game ad editing skill in Chinese](skills/edit-gameplay-ads/SKILL.md)
 
 ## 桜乱 · Japanese drama subtitles
 
