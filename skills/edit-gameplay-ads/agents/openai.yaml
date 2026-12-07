@@ -1,0 +1,4 @@
+interface:
+  display_name: "达人游戏广告剪辑"
+  short_description: "从日语脚本和实拍素材剪分层广告，校对实况反应、客户返修与成片交付"
+  default_prompt: "用 $edit-gameplay-ads 按本次 brief 处理达人游戏广告，核对游戏事件、实际台词和本轮交付范围。"
