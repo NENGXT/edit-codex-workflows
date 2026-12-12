@@ -1,20 +1,22 @@
-# 广告剪辑与日语字幕 · Codex 制作案例
+# 广告剪辑与日语字幕 · Codex Skills
 
 中文 · [日本語](README.ja.md) · [English](README.en.md)
 
-我把做片时反复用到的判断、操作和检查写成了两套 Codex Skill。这里用两件真实作品说明方法怎么来的，也提供可以复用的步骤和样例。
+我把剪辑和审片时反复用到的判断写成了两套 Skill。下面可以直接打开工作流程，也可以从实际项目看我怎样使用它们。
 
-## Whiteout Survival · 日语游戏广告
+## [达人游戏广告剪辑](skills/edit-gameplay-ads/SKILL.md)
 
-我负责这条日语广告的剪辑与返修。先做竖版素版，逐句把达人反应对到游戏动作，再让 Codex 根据审片时码调整小窗、对白和字幕。竖版确认后，按本轮要求另做横版和 4:5，逐版复核成片。
+拍摄前，按脚本和游戏素材批量做提词片。剪辑时，先找到解锁、收钱等动作发生的那一帧，再对齐达人小窗、对白和字幕。返修时对照原拍听完句尾，检查抠像边缘和花字，最后回看导出的成片。
 
-[看剪辑流程与成片核验](docs/edit.md) · [打开达人游戏广告剪辑 Skill](skills/edit-gameplay-ads/SKILL.md)
+[拍摄提词片](skills/edit-gameplay-ads/references/tools.md#拍摄提词片) · [抠像与花字](skills/edit-gameplay-ads/references/picture.md) · [对白与混音](skills/edit-gameplay-ads/references/revision.md) · [工程与交付](skills/edit-gameplay-ads/references/delivery.md)
 
-## 《桜乱》· 日语短剧字幕
+[制作案例 · Whiteout Survival 日语游戏广告](docs/edit.md)
 
-第 3–10 集的 7 份源片先按集整理出 **150 条候选字幕**。听不清的句子可以按时间码回到镜头。复听和确认角色语境后，我再定词、调整字幕入点。
+## [日语短剧字幕校对](skills/review-japanese-subtitles/SKILL.md)
 
-[看短剧案例与演示](docs/dialogue.md) · [打开日语短剧字幕校对 Skill](skills/review-japanese-subtitles/SKILL.md)
+按集生成带时码的字幕初稿，回到原镜头排查漏句、复听难句。我结合表演和语境定词，再看字幕是否跟上了说话的节奏。
+
+[制作案例 · 《桜乱》第 3–10 集，7 份源片、150 条候选字幕](docs/dialogue.md)
 
 ## 在自己的项目中使用
 

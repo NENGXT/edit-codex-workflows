@@ -1,20 +1,22 @@
-# Game ad editing and Japanese subtitles with Codex
+# Game ad editing and Japanese subtitles · Codex Skills
 
 [中文](README.md) · [日本語](README.ja.md) · English
 
-These two productions show the editing decisions I made, the steps I delegated to Codex, and the checks I ran before handing work over. I turned the repeatable parts into two Codex skills.
+I turned the decisions I make during editing and review into two Codex skills. Each skill links to the working instructions in Chinese and a production case in English.
 
-## Whiteout Survival · Japanese game ad
+## [Editing gameplay ads with on-camera creators](skills/edit-gameplay-ads/SKILL.md)
 
-I edited and revised this Japanese game ad. I started with a portrait rough cut and timed each reaction to the gameplay. I then used Codex to adjust the inset, dialogue, and captions together at the timecodes I marked in review. Once we had settled the portrait edit, I adapted it to the requested landscape and 4:5 formats and checked each export.
+Before a shoot, I match each script to its gameplay footage and prepare timed cue videos in batches. In the edit, I mark the frame where an area unlocks or the first payment appears, then align the creator inset, dialogue and captions. I check line endings against the original takes, inspect matte edges and animated captions, and review the exported file.
 
-[See the editing workflow and export checks](docs/edit.en.md) · [Game ad editing skill in Chinese](skills/edit-gameplay-ads/SKILL.md)
+[Cue videos](skills/edit-gameplay-ads/references/tools.md#拍摄提词片) · [Compositing and captions](skills/edit-gameplay-ads/references/picture.md) · [Dialogue and mixing](skills/edit-gameplay-ads/references/revision.md) · [Project handoff and export](skills/edit-gameplay-ads/references/delivery.md)
 
-## 桜乱 · Japanese drama subtitles
+[Case study · Whiteout Survival, Japanese gameplay ad](docs/edit.en.md)
 
-Seven source files for episodes 3–10 yielded **150 draft cues**. The timecodes let me return to the exact shot when a line was hard to hear. I checked the performance and context before editing the words and cue timing.
+## [Reviewing Japanese drama subtitles](skills/review-japanese-subtitles/SKILL.md)
 
-[Watch the demo and read the case](docs/dialogue.en.md) · [Japanese subtitle review skill in Chinese](skills/review-japanese-subtitles/SKILL.md)
+I generate a timed draft for each episode and revisit the original shots to catch missing lines and check unclear speech. I use the performance and context to settle the wording, then check the cue timing against the delivery.
+
+[Case study · 桜乱, episodes 3–10, seven source files and 150 draft cues](docs/dialogue.en.md)
 
 ## Use a skill in your project
 

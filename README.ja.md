@@ -1,20 +1,22 @@
-# ゲーム広告編集と日本語字幕 · Codex 制作事例
+# ゲーム広告編集と日本語字幕 · Codex Skills
 
 [中文](README.md) · 日本語 · [English](README.en.md)
 
-制作で繰り返し使った判断、作業手順、確認方法を、二つの Codex Skill にまとめました。実際の作品を見ながら、それぞれの手順がどんな場面で役立つかを確認できます。
+編集や試写で繰り返し使う判断基準を、二つの Codex Skill にまとめました。手順書は中国語で、制作事例は日本語で読めます。
 
-## Whiteout Survival · 日本向けゲーム広告
+## [出演者のリアクションを生かしたゲーム広告編集](skills/edit-gameplay-ads/SKILL.md)
 
-日本向けゲーム広告の編集と修正を担当しました。まず縦版のラフを作り、ゲーム内の動きに出演者の反応を一言ずつ合わせました。試写で指定したタイムコードを基準に、Codexで小窓、セリフ、字幕をまとめて調整。縦版を固めてから、依頼のあった横版と4:5に展開し、書き出した各ファイルを確認しました。
+撮影前に台本とプレイ映像を照合し、セリフを表示する撮影用のガイド動画をまとめて作ります。編集では、エリアが解放された瞬間や最初の報酬を受け取ったフレームに、出演者のワイプ、セリフ、字幕を合わせます。修正時は元の音声と聞き比べて語尾の欠けを防ぎ、切り抜きの輪郭やテロップの動きを書き出し後にも確認します。
 
-[編集の流れと書き出しの検証](docs/edit.ja.md) · [ゲーム広告編集 Skill（中文）](skills/edit-gameplay-ads/SKILL.md)
+[撮影用ガイド動画](skills/edit-gameplay-ads/references/tools.md#拍摄提词片) · [合成とテロップ](skills/edit-gameplay-ads/references/picture.md) · [セリフと整音](skills/edit-gameplay-ads/references/revision.md) · [プロジェクトの引き継ぎと書き出し](skills/edit-gameplay-ads/references/delivery.md)
 
-## 『桜乱』· 日本語字幕
+[制作事例 · Whiteout Survival 日本向けゲーム広告](docs/edit.ja.md)
 
-第3〜10話の素材7本から、時間情報付きの字幕候補を150枚用意しました。聞き取りづらい箇所は該当カットに戻り、音と芝居を確かめてから言葉と字幕の入りを決めました。
+## [日本語ショートドラマの字幕校正](skills/review-japanese-subtitles/SKILL.md)
 
-[ドラマの制作事例とデモ](docs/dialogue.ja.md) · [日本語字幕確認 Skill（中文）](skills/review-japanese-subtitles/SKILL.md)
+各話のタイムコード付き字幕案を一括で作り、元の映像に戻ってセリフの抜けや聞き取りにくい箇所を確認します。芝居や前後の文脈を踏まえて表記を決め、字幕の入りを発話に合わせます。
+
+[制作事例 · 『桜乱』第3〜10話、素材7本から字幕候補150件](docs/dialogue.ja.md)
 
 ## 自分のプロジェクトで使う
 
